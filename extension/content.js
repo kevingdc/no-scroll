@@ -14,6 +14,11 @@ function apply() {
     document.querySelector('.ytp-autonav-toggle-button[aria-checked="true"], .ytwAutonavToggleButtonHost[aria-pressed="true"]')?.click();
   }
 
+  // Collapsing through YouTube's own button (not just hiding) lets the player reclaim the chat's width.
+  if (document.documentElement.classList.contains('ns-yt-chat') && document.querySelector('ytd-watch-flexy[live-chat-present-and-expanded]')) {
+    document.querySelector('ytd-live-chat-frame #show-hide-button button')?.click();
+  }
+
   if (document.documentElement.classList.contains('ns-yt-theater')) {
     enterTheater();
   }

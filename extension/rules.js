@@ -18,6 +18,7 @@ const RULES = [
   { id: 'yt-comments', site: 'YouTube', label: 'Hide comments', host: /(^|\.)youtube\.com$/ },
   { id: 'yt-autoplay', site: 'YouTube', label: 'Disable autoplay (on open, next video, hover previews)', host: /(^|\.)youtube\.com$/ },
   { id: 'yt-related', site: 'YouTube', label: 'Hide recommended videos', host: /(^|\.)youtube\.com$/ },
+  { id: 'yt-chat', site: 'YouTube', label: 'Hide live chat', host: /(^|\.)youtube\.com$/ },
   { id: 'yt-theater', site: 'YouTube', label: 'Open videos in theater mode', host: /(^|\.)youtube\.com$/, path: /^\/watch(\?|$)/ },
   { id: 'yt-likes', site: 'YouTube', label: 'Hide like/dislike buttons', host: /(^|\.)youtube\.com$/ },
 ];

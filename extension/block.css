@@ -21,6 +21,8 @@ html.ns-yt-comments reel-action-bar-view-model button-view-model:has([aria-label
 html.ns-yt-comments ytd-reel-video-renderer #comments-button,
 html.ns-yt-comments ytm-item-section-renderer:has(comments-entry-point-teaser-view-model),
 html.ns-yt-comments ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-comments-section"],
+html.ns-yt-chat ytd-live-chat-frame,
+html.ns-yt-chat ytd-watch-metadata #teaser-carousel:has(yt-text-carousel-item-view-model),
 html.ns-yt-autoplay ytd-video-preview,
 html.ns-yt-autoplay #video-preview,
 html.ns-yt-likes segmented-like-dislike-button-view-model,
