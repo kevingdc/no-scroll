@@ -11,7 +11,7 @@ browser.storage.sync.get().then((settings) => {
       list.append(Object.assign(document.createElement('h2'), { textContent: site }));
     }
 
-    const box = Object.assign(document.createElement('input'), { type: 'checkbox', checked: settings[rule.id] !== false });
+    const box = Object.assign(document.createElement('input'), { type: 'checkbox', checked: settings[rule.id] ?? !rule.defaultOff });
     box.addEventListener('change', () => browser.storage.sync.set({ [rule.id]: box.checked }));
 
     const label = document.createElement('label');

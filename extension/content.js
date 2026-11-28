@@ -6,7 +6,7 @@ let settings = {};
 function apply() {
   const url = location.pathname + location.search;
   for (const rule of RULES) {
-    const active = settings[rule.id] !== false && rule.host.test(location.hostname) && (!rule.path || rule.path.test(url));
+    const active = (settings[rule.id] ?? !rule.defaultOff) && rule.host.test(location.hostname) && (!rule.path || rule.path.test(url));
     document.documentElement.classList.toggle('ns-' + rule.id, active);
   }
 
