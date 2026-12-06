@@ -1,10 +1,12 @@
 html.ns-fb-feed [role="main"],
-/* Mobile Facebook keeps every tab in one scroller, so hide what follows the tab bar only while Feed is the active tab. */
+/* Mobile Facebook: hide the scroller's content while Feed is the active tab. Older layout has the tab bar inside the scroller; newer one has it in a fixed header. */
 html.ns-fb-feed [data-type="vscroller"]:has(> [role="tablist"] [aria-label^="feed"][aria-selected="true"]) > [role="tablist"] ~ *,
+html.ns-fb-feed [data-mcomponent="MScreen"]:has([role="tablist"] [aria-label^="feed"][aria-selected="true"]):not(:has([data-type="vscroller"] [role="tablist"])) [data-type="vscroller"] > *,
 html.ns-fb-reels [role="tab"][aria-label^="reels"],
 html.ns-fb-marketplace [role="main"],
 html.ns-fb-marketplace [role="navigation"]:not([aria-label]),
 html.ns-fb-marketplace [data-type="vscroller"] > [role="tablist"] ~ *,
+html.ns-fb-marketplace [data-mcomponent="MScreen"]:not(:has([data-type="vscroller"] [role="tablist"])) [data-type="vscroller"] > *,
 html.ns-ig-feed main,
 html.ns-ig-reel main > [role="toolbar"],
 html.ns-ig-reel div:has(svg[aria-label="Like"]):has(svg[aria-label="Comment"]):not(:has(video)),
