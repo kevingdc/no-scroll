@@ -11,7 +11,7 @@ const RULES = [
   { id: 'ig-reel', site: 'Instagram', label: 'Hide likes, comments and next/previous on reels', host: /(^|\.)instagram\.com$/,
     path: /^\/reels?\/[^/?]+/ },
   { id: 'li-feed', site: 'LinkedIn', label: 'Hide home feed', host: /(^|\.)linkedin\.com$/,
-    path: /^\/feed\/?(\?|$)/ },
+    path: /^\/feed\/?((foryou|network)\/?)?(\?|$)/ },
   { id: 'rd-feed', site: 'Reddit', label: 'Hide home, News, Explore and subreddit feeds', host: /(^|\.)reddit\.com$/,
     path: /^\/((best|hot|new|top|rising|news|explore)\/?)?(\?|$)|^\/r\/[^/]+\/?((best|hot|new|top|rising|controversial)\/?)?(\?|$)/ },
   { id: 'rd-sidebar', site: 'Reddit', label: 'Hide sidebars on all pages', host: /(^|\.)reddit\.com$/ },
